@@ -209,6 +209,7 @@ console.log(r!=s);//false
 console.log(r!==s);//false
 
 /*
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Equality
 Equality operators
 =========================
 1.loose equality == (Not recommended)
