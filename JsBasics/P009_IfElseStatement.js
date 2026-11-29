@@ -32,7 +32,7 @@ console.log("-----------------------");
 
 //Range validation 200-299
 
-let responseCode=280;
+let responseCode=380;
 
 if(responseCode>=200 && responseCode<=299)
 {
@@ -45,8 +45,29 @@ if(responseCode>=200 && responseCode<=299)
 
 console.log("-----------------");
 //test for even/odd number
+
+let num=15;
+if(num%2===0)
+{
+    console.log(`${num} is Even`);
+    
+}
+else{
+      console.log(`${num} is Odd`);
+}
+
+
 //test for given number is positive or negative
 
+let inputNum=-10;
+
+if(inputNum>=0)
+{
+    console.log(`${inputNum} is Positive number`);
+    
+}else{
+    console.log(`${inputNum} is Negative number`);
+}
 
 
 
