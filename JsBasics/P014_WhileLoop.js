@@ -54,6 +54,50 @@ while(i<=5)
     
 }
 
+//calculate sum of digits num=123 1+2+3=6 here we can use while loop as digits are not fixed
+
+let num=1036,rem=0,sum=0;
+//floor(): Returns the greatest integer less than or equal to its numeric argument.
+while(num>0)
+{
+    rem=num%10;
+    num=Math.floor(num/10);
+    sum=sum+rem;
+}
+
+console.log("Sum of digits are: "+sum);
+
+console.log("----------------------");
+//Reverse number
+
+let num1=9835689,rm=0,rev=0;
+console.log("Original number is: "+num1);
+while(num1>0)
+{
+    rm=num1%10;
+    num1=Math.floor(num1/10);
+    rev=rev*10+rm;
+}
+console.log("Reverse number is: "+rev);
+
+
+/*
+homework
+1. write a code to check given number is palindrom
+2. write a code to check 153 is an armstrong number
+ sum=sum+rem*rem*rem;
+ 
+*/
+
+
+
+
+
+
+
+
+
+
 
 
 
