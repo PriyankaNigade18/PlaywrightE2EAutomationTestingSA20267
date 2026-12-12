@@ -6,6 +6,9 @@ Array
 - Array is 0 index based
 - Array is Dynamic Object in Js it comes under nonprimitive data type
 
+-In Array we have at(negative index)
+arrayName.at(-ve index)
+
 Different ways to create Array in Js
 ====================================
 1. Array Literal
