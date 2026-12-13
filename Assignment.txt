@@ -436,3 +436,44 @@ Declare an array with "LoginFail", "CheckoutFail", "SearchFail" and:
 4. Extract only the first 2 failed tests  
 5. Replace "CheckoutFail" with "PaymentFail"  
 6. Convert all failures into a single comma-separated string
+
+String Assignments
+=======================
+Assignment1: 
+Problem: 
+Count the number of words in a sentence. 
+Input: “I am learning javascript” 
+Output: 4 
+
+Assignment2: 
+Problem: 
+Remove duplicate characters from a string. 
+Input: “Programming” 
+Output:Progamin 
+
+Assignment3: 
+Problem: 
+Capitalize the first letter of a string. 
+Input: “javascript” 
+Output: “Javascript” 
+
+Assignment4: 
+Problem: 
+Remove all spaces from a string. 
+Input: “Welcome to learn playwright” 
+Output:”Welcometolearnplaywright” 
+
+Assignment5: 
+Problem: 
+Find the number of characters in a string with and without using length. 
+
+Assignment6: 
+Problem: 
+Count the number of vowels in a string. 
+Input:”Javascript” 
+Output: 3
+
+Assignment7: 
+Problem: 
+Reverse a string given string
+string: 'Learn Playwright with Js'
