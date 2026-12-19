@@ -105,13 +105,14 @@ console.log(res2);
 /*
 Spread Operator
 ================
-- Using spread operator(...) we canstore multiple elements into array
+- Using spread operator(...) we cans copy elements to array
 - With spread operator we can add multiple parameters to function and then it is called Rest Parameter
 
 Scenarios
 ================
 1.For copy one array into other array we use spread operator
 2.For Array desructring and object Desructuring we use spread operator
+3.To Copy object we use spread... operator
 
 
 */

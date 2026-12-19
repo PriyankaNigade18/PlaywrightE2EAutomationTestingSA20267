@@ -9,7 +9,7 @@ Prevents the modification of existing property attributes and values, and preven
 Prevents the modification of attributes of existing properties, and prevents the addition of new properties.
 
 */
-const user1={
+const  user1={
     id:1010,
     fname:'Kiran',
     location:'UK'
@@ -33,6 +33,11 @@ console.log(user1.id);
 
 //delete
 //delete user1.fname;//TypeError: Cannot delete property 'fname' of #<Object>
+
+//let : reference is modified/changed/mutable
+user1={phno:979898};//TypeError: Assignment to constant variable.
+console.log(user1);
+
 console.log("-------------------");
 
 const user2={
